@@ -31,8 +31,6 @@ export function createStampFromSignals(
       source: reading.source,
       accuracyMeters: reading.accuracyMeters,
       altitudeMeters: reading.altitudeMeters,
-      lat: reading.lat,
-      lon: reading.lon,
       platform: 'linux',
     },
   };

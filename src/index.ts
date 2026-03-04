@@ -76,3 +76,4 @@ export { collectGeoclue, readGeoclue } from './collect';
 export { createStampFromSignals } from './create';
 export { signStamp } from './sign';
 export { verifyGeoclueStamp } from './verify';
+export { canonicalize } from './canonicalize';
